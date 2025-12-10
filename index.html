@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EXPECT WELDING SERVICES</title>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      /* start with a dark fallback color; JS will set a background image if it finds one */
+      background-color: #0b0b0b;
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      line-height: 1.5;
+      padding: 18px;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 28px auto;
+      background: rgba(0,0,0,0.55);
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    header { text-align: center; margin-bottom: 8px; }
+    h1 { margin: 0 0 8px 0; font-size: 1.9rem; }
+    h2 { text-align: center; margin-top: 18px; }
+
+    .center-img {
+      display: block;
+      margin: 14px auto;
+      border-radius: 10px;
+      width: 230px;
+      height: 230px;
+      object-fit: cover;
+      border: 2px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.02);
+    }
+
+    ul { margin-left: 1.4em; }
+    li { margin-bottom: 6px; }
+
+    .contact { text-align: center; margin-top: 16px; font-size: 1.05rem; }
+
+    footer { text-align:center; margin-top: 20px; color: #ddd; font-size: 0.9rem; }
+
+    .notice {
+      margin: 12px auto 0;
+      max-width: 900px;
+      text-align: center;
+      color: #ffdd99;
+      font-size: 0.95rem;
+    }
+
+    .hidden { display: none; }
+
+    @media (max-width:520px) {
+      .center-img { width: 160px; height: 160px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Modimola MJ Welding Services</h1>
+    </header>
+
+    <!-- Leave src empty; script will set it to the correct filename if found -->
+    <img id="logo" class="center-img" alt="Modimola MJ Logo" />
+
+    <!-- Inline SVG fallback (hidden by default) -->
+    <div id="svgLogo" class="hidden" style="text-align:center; margin-top:6px;">
+      <svg width="160" height="160" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="1" y="5" width="22" height="14" rx="2" fill="#222" />
+        <circle cx="18" cy="12" r="2" fill="#ffcc00"/>
+        <path d="M6 10l4 4M10 10l-4 4" stroke="#ffcc00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div id="missingNotice" class="notice hidden">
+      Images not found. Make sure your image files are uploaded to the same folder as this HTML file and that filenames match exactly (including capitalization).
+    </div>
+
+    <h2>About us</h2>
+    <p>
+      Expert welding service delivering precision, quality, and reliability for all your fabrication needs.
+      At Modimola MJ welding services, we bring metal to life with unmatched craftsmanship, cutting-edge technology, and a passion for perfection.
+      Whether you're building from the ground up or need expert repairs, we’re your go-to welding specialists.
+    </p>
+
+    <p>
+      What truly sets us apart is our commitment to customer satisfaction. We offer fast, transparent quotes, competitive pricing, and a dedication to getting the job done right the first time.
+      Our mobile welding service brings the shop to your site, saving you time and hassle while ensuring the same high-quality results.
+      From residential gates and railings to heavy-duty trailer repairs and industrial fabrication, we approach every job with the same level of care and attention to detail.
+    </p>
+
+    <h2>Our services</h2>
+    <ul>
+      <li>Gate service & Renovating</li>
+      <li>Windows & Door burglar bars</li>
+      <li>Fencing</li>
+      <li>Braai stands</li>
+      <li>Trailers & Renovating</li>
+      <li>Parking area fabrication</li>
+      <li>Shelves</li>
+      <li>T-pole washing line</li>
+      <li>Wall & pavement paintings</li>
+    </ul>
+
+    <h2>Why choose us</h2>
+    <ul>
+      <li>🛠️ Custom Fabrication: From structural steel to artistic metalwork, we turn your vision into reality.</li>
+      <li>⏱️ Fast Turnaround: We respect your time — efficient work without compromising quality.</li>
+      <li>💪 Built to Last: High-grade materials and proven techniques ensure durability and safety.</li>
+      <li>🚚 Mobile Welding Services: On-site welding available — we come to you.</li>
+      <li>✅ Safety First: We follow strict safety protocols on every job.</li>
+    </ul>
+
+    <h2>🧰 Serving the industry with Pride</h2>
+    <p>
+      We’re proud to support local businesses, homeowners, and contractors with reliable, affordable welding solutions. No job is too big or small — we weld it all!
+    </p>
+
+    <h2>Contact us</h2>
+    <div class="contact">
+      ☎ +27735121344 &nbsp; | &nbsp; +27649936228
+    </div>
+
+    <footer>&copy; 2025 Modimola MJ WELDING SERVICES. All rights reserved.</footer>
+  </main>
+
+  <script>
+    // Candidate filenames (case-sensitive). Add your exact filenames here if different.
+    const logoCandidates = [
+      'IMG-20251118-WA0295.jpg',
+      'IMG-20251118-WA0295.jpeg',
+      'IMG-20251118-WA0295.png',
+      'img-20251118-wa0295.jpg',
+      'logo.jpg',
+      'logo.png',
+      'logo.svg'
+    ];
+
+    const bgCandidates = [
+      'wp2035068.jpg',
+      'WP2035068.jpg',
+      'background.jpg',
+      'background.png',
+      'bg.jpg'
+    ];
+
+    const logoEl = document.getElementById('logo');
+    const svgLogo = document.getElementById('svgLogo');
+    const missingNotice = document.getElementById('missingNotice');
+
+    // Try to find and set the logo file
+    function findLogo(i = 0) {
+      if (i >= logoCandidates.length) {
+        // none found -> show SVG fallback and a notice
+        logoEl.style.display = 'none';
+        svgLogo.classList.remove('hidden');
+        missingNotice.classList.remove('hidden');
+        return;
+      }
+      const url = logoCandidates[i];
+      const img = new Image();
+      img.onload = function() {
+        logoEl.src = url;
+        logoEl.style.display = '';
+        svgLogo.classList.add('hidden');
+      };
+      img.onerror = function() {
+        findLogo(i + 1);
+      };
+      img.src = url;
+    }
+
+    // Try to find and set a background image
+    function findBg(i = 0) {
+      if (i >= bgCandidates.length) {
+        // none found -> keep background-color fallback and show notice
+        missingNotice.classList.toggle('hidden', logoEl.src || svgLogo);
+        return;
+      }
+      const url = bgCandidates[i];
+      const img = new Image();
+      img.onload = function() {
+        // set the background only when the image is confirmed available
+        document.body.style.backgroundImage = `url('${url}')`;
+        missingNotice.classList.add('hidden');
+      };
+      img.onerror = function() {
+        findBg(i + 1);
+      };
+      img.src = url;
+    }
+
+    // Run checks once DOM is ready
+    document.addEventListener('DOMContentLoaded', function() {
+      findLogo();
+      findBg();
+    });
+  </script>
+</body>
+</html>
+
+
+
